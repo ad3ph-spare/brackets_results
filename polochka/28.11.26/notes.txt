@@ -1,0 +1,3 @@
+Is merge of:
+1) final_gen_opt_!3n_200k_28.11.26
+2) final_gen_shifts_3n_unrestricted_28.11.26
