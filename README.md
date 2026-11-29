@@ -48,4 +48,4 @@ $ tree .
 * Adding newer folders without moving older to archive is not recommended!
 
 Authors: Artem Golomolzin & Ilya Martchenko
-Special thanks to Nikita Karpenko-Chernikov, Klim Sladkov, Evgeny Yunosov, Alexander Zinkevich, Felix Engelmann.
+Special thanks to Nikita Karpenko-Chernikov, Klim Sladkov, Evgeny Yunosov, Felix Engelmann, Timotheus Hell, Georg Hofferek, Hieorhi Liaśnieuski, Alexander Zinkevich, Sergey Bulykin.
