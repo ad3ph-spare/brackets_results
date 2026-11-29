@@ -1,8 +1,13 @@
 # brackets_results
 
+Repo that keeps both the most recent 'best for real use' brackets for IYPT and other tournaments, as well as historical brackets, with all of them evaluated and sorted, best to worst, with the help of Fu metric.
+
+The other repo, https://github.com/ad3ph/iypt_bracket_gen.git, keeps the Fu metric description, implementation (python), and a bunch of tools to generate and evaluate brackets. 
+
 ubf is 'universal brackets format'
 
-```
+```bash
+$ tree .
 ├── archive                                         # Historical brackets and various analyses 
 │   ├── 3n_yunosov                                  # 5 fights brackets for 3n, created manually by Ilya
 │   │   └── plaintext                               # In plaintext format, older unbatched format
@@ -41,3 +46,6 @@ ubf is 'universal brackets format'
 ```
 
 * Adding newer folders without moving older to archive is not recommended!
+
+Authors: Artem Golomolzin & Ilya Martchenko
+Special thanks to Nikita Karpenko-Chernikov, Klim Sladkov, Evgeny Yunosov, Alexander Zinkevich, Felix Engelmann.
